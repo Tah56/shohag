@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="navbar">
+                <div class="logo">
+                    <h1>shohagh</h1>
+                </div>
+                <div class="nav-btn">
+                    <a href="">HOME</a>
+                    <a href="">TICKETS</a>
+                    <a href="">PROFILES</a>
+                    <a href="">CONTACT US</a>
+                    <a href="">FQA</a>
+                    <span></span>
+                </div>
+            </div>
+
+        </nav>
+    </header>
+    <main>
+        <div class="img">
+
+        </div>
+        
+        <div class="form">
+            <div class="container">
+
+                <h2>Book your ticket from the country's best bus operator</h2>
+                <form action="">
+                    <div class="min-box">
+                        <div class="from">
+                            <label for="from">from</label>
+                            <i class="fa-solid fa-location-dot" id="location"></i>
+                            <input type="text" list="starts" id="from" placeholder=" from" required>
+                        </div>
+                        <div class="to">
+                            <label for="to">to</label>
+                            <i class="fa-solid fa-location-dot" id="location"></i>
+                            <input type="text" list="starts" id="to" placeholder=" to" required>
+                        </div>
+                        <div class="date">
+                            <label for="date">date</label>
+                            <input type="date" id="date"  required>
+                        </div>
+                        <div class="type-row">
+                            <label><input type="radio" name="busType" value="AC" checked><span>AC</span></label>
+                            <label><input type="radio" name="busType" ><span>Non AC</span></label>
+                         </div>
+                    </div>
+
+                        <datalist id="starts">
+                            <option value="Dhaka"></option>
+                             <option value="Chittagong"></option>
+                             <option value="Sylhet"></option>
+                             <option value="Khulna"></option>
+                             <option value="Rajshahi"></option>
+                             <option value="Barishal"></option>
+                             <option value="Rangpur"></option>
+                             <option value="Mymensingh"></option>
+                             <option value="Benapole"></option>
+                             <option value="Cox's Bazar"></option>
+                             <option value="Bogura"></option>
+                             <option value="Feni"></option>
+                             <option value="Chuadanga"></option>
+                             <option value="Chuknagar"></option>
+                             <option value="Arpara"></option>
+                        </datalist>
+                        
+                        <div class="actions" >
+                           <button type="submit" >🔍 Search Buses</button>
+                        </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <aside>
+        <div class="offers">
+            <div class="header">
+
+            </div>
+            <div class="container">
+                <div class="box-1"></div>
+                <div class="box-2"></div>
+                <div class="box-3"></div>
+                <div class="box-4"></div>
+                <div class="box-5"></div>
+                <div class="box-6"></div>
+            </div>
+        </div>
+    </aside>
+    <script src="java.js"></script>
+</body>
+</html>
