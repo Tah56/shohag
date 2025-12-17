@@ -178,7 +178,7 @@ h2{
 }
 
 .containr{
-    width: 50rem;
+    width: 56rem;
     height: 400px;
      margin: 0 auto;
     display: flex;
@@ -187,6 +187,7 @@ h2{
     border: 1px solid black;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
+
 }
 
 .containr::-webkit-scrollbar{
@@ -202,5 +203,5 @@ body::-webkit-scrollbar{
     height: 200px;
     width: 150px; 
     border: 1px solid cyan;
-    margin: 0 0px 0 15px;
+    margin: 0 12px;
 } 
